@@ -1,0 +1,9 @@
+{
+  "name": "farmingo-root",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix farmingo start",
+    "dev": "npm --prefix farmingo run dev",
+    "seed": "npm --prefix farmingo run seed"
+  }
+}

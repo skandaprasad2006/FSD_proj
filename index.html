@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farmingo — Home</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <div id="globalLoader" class="loader-overlay active"><div class="spinner"></div></div>
+  <div id="navbar-placeholder"></div>
+
+  <main class="main-container">
+    <div class="page-header">
+      <h1>Find the Right Equipment</h1>
+      <p>Rent high-quality agricultural machinery from verified owners.</p>
+      <div style="margin-top: 1rem; max-width:400px; position:relative;">
+        <i class="fas fa-search" style="position:absolute; left:12px; top:50%; transform:translateY(-50%); color:var(--text-muted)"></i>
+        <input type="text" id="searchInput" class="form-control" style="padding-left:35px;" placeholder="Search tractors, drones...">
+      </div>
+    </div>
+    <div class="filter-bar" id="filterBar"></div>
+    <div class="grid" id="equipmentGrid"></div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+  
+  <div class="modal" id="detailModal">
+    <div class="modal-content lg" id="detailModalBody"></div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
